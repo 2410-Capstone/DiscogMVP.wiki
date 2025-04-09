@@ -1,0 +1,1 @@
+Used to store any technical details not found in the readme
